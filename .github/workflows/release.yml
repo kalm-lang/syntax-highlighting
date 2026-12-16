@@ -68,8 +68,12 @@ jobs:
             printf '%s\n' "$output" >&2; exit 1
           fi
       - name: Prepare and check package
+        env:
+          RELEASE_VERSION: ${{ steps.release.outputs.version }}
         run: |
-          npm pkg set version="${{ steps.release.outputs.version }}"
+          if [[ "$(node -p 'require("./package.json").version')" != "$RELEASE_VERSION" ]]; then
+            npm pkg set version="$RELEASE_VERSION"
+          fi
           npm test
           npm run check
           npm pack --dry-run

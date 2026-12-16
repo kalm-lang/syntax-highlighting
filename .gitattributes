@@ -1,2 +1,10 @@
 # Preserve the extracted grammar bytes on every platform.
 grammars/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Keep npm package contents stable across checkout platforms.
+LICENSE text eol=lf
+README.md text eol=lf
+PROVENANCE.md text eol=lf
+package.json text eol=lf
+src/*.mjs text eol=lf
+src/*.mts text eol=lf
