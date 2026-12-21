@@ -34,15 +34,15 @@
     "prepack": "npm test && npm run check"
   },
   "dependencies": {
-    "shiki": "4.6.0",
-    "@shikijs/langs": "4.6.0",
-    "@shikijs/themes": "4.6.0"
+    "shiki": "4.6.1",
+    "@shikijs/langs": "4.6.1",
+    "@shikijs/themes": "4.6.1"
   },
   "devDependencies": {
-    "@playwright/test": "1.65.0",
-    "typescript": "7.0.2",
-    "vite": "8.3.6",
-    "@types/node": "26.6.6"
+    "@playwright/test": "1.66.1",
+    "typescript": "7.1.2",
+    "vite": "8.4.4",
+    "@types/node": "26.6.12"
   },
   "publishConfig": {
     "registry": "https://npm.pkg.github.com"
